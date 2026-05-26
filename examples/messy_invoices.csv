@@ -1,0 +1,21 @@
+﻿Customer,Invoice Date,Amount,Status,Department,Invoice ID
+Müller GmbH,01.05.2026,"1.200,50 €",bezahlt,Sales,INV-1001
+Schmidt & Partner,2026-05-02,850.00,Paid,Finance,INV-1002
+  Weber Consulting  ,5/3/26,"1,450.75",OPEN,Operations,INV-1003
+Klein Büroservice,04.05.2026,"300,00 €",Offen,Support,INV-1004
+Becker IT Solutions,2026/05/05,2200.10,overdue,IT,INV-1005
+Hoffmann Handel,06.05.2026,"2.500,00 €",überfällig,Sales,INV-1006
+,07.05.2026,700.00,paid,Finance,INV-1007
+Fischer Services,invalid-date,950.00,bezahlt,Operations,INV-1008
+Neumann Logistik,09.05.2026,,open,Logistics,INV-1009
+Richter Design,10.05.2026,-150.00,paid,Marketing,INV-1010
+Wolf GmbH,11.05.2026,0,offen,Sales,INV-1011
+Müller GmbH,01.05.2026,"1.200,50 €",bezahlt,Sales,INV-1001
+Bauer Maschinen,12.05.2026,"3.100,99 €",unknownstatus,Production,INV-1012
+Schulz Elektro,13.05.2026,"1,800.25",Paid,Field Service,
+Krause Digital,14.05.2026,"999,90 €",pending,IT,INV-1014
+Lange Office,2026-05-15,450.00,DONE,Administration,INV-1015
+Meier Export,16.05.2026,"2.750,00 €",late,Sales,INV-1016
+Zimmermann Bau,17.05.2026,"1.050,40 €",bezahlt,Operations,INV-1017
+Hartmann Media,18.05.2026,"abc",open,Marketing,INV-1018
+  Schneider KG  ,19.05.2026,"600,00 €",OFFEN,Support,INV-1019
